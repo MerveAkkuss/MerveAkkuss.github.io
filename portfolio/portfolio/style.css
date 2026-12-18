@@ -1,0 +1,46 @@
+:root{
+  --ink:#0F1B26; --paper:#EEF2F4; --muted:#51606d; --line:#c9d3da;
+  --accent:#1F4FD8; --heat:#FF7A3D;
+  --head:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Instrument Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--heat);outline-offset:3px}
+
+.hero{position:relative;min-height:88vh;background:var(--ink);color:#fff;display:flex;flex-direction:column;overflow:hidden}
+#flow{position:absolute;inset:0;width:100%;height:100%;display:block}
+.nav{position:relative;z-index:2;display:flex;gap:1.5rem;justify-content:flex-end;padding:1.5rem clamp(1.25rem,5vw,4rem)}
+.nav a{color:#fff;text-decoration:none;font-weight:500;border-bottom:2px solid transparent}
+.nav a:hover{border-color:var(--heat)}
+.hero-text{position:relative;z-index:2;margin:auto 0 0;padding:0 clamp(1.25rem,5vw,4rem) clamp(2.5rem,8vh,5rem);max-width:40rem;pointer-events:none}
+h1{font:700 clamp(3rem,9vw,6.5rem)/0.95 var(--head);letter-spacing:-0.03em;margin:0 0 1.25rem}
+.lead{font-size:1.2rem;color:#d6e0e7;max-width:34rem;margin:0}
+
+.wrap{max-width:46rem;margin:0 auto;padding:4rem clamp(1.25rem,5vw,2rem) 0}
+h2{font:700 1.9rem/1.1 var(--head);letter-spacing:-0.02em;margin:0 0 1.25rem}
+h3{font:600 1.3rem/1.2 var(--head);margin:0 0 .25rem}
+
+.project{border-left:3px solid var(--accent);padding:.25rem 0 .25rem 1.25rem;margin:0 0 2.25rem}
+.meta{margin:0 0 .5rem;color:var(--muted);font-size:.95rem}
+.project p:not(.meta){margin:0 0 .75rem}
+.tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.tags li{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.15rem .75rem;font-size:.875rem}
+
+.timeline{list-style:none;margin:0;padding:0 0 0 1.25rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;margin:0 0 1.75rem}
+.timeline li::before{content:"";position:absolute;left:calc(-1.25rem - 7px);top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.timeline span{display:block;color:var(--muted);font-size:.95rem}
+.timeline p{margin:.25rem 0 0}
+
+.plain{list-style:none;padding:0;margin:0}
+.plain li{margin:0 0 .5rem}
+
+.foot{padding-bottom:3rem;color:var(--muted);font-size:.9rem}
+
+@media (max-width:600px){
+  .nav{gap:1rem;font-size:.95rem;justify-content:flex-start;flex-wrap:wrap}
+}

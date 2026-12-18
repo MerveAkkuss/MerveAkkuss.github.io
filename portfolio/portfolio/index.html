@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merve Atik | CFD Analiz Mühendisi</title>
+  <meta name="description" content="Merve Atik: yanma, ısı transferi ve akışkanlar dinamiği üzerine çalışan CFD analiz mühendisi. Projeler ve deneyim.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <canvas id="flow" aria-hidden="true"></canvas>
+  <nav class="nav" aria-label="Ana menü">
+    <a href="#projeler">Projeler</a>
+    <a href="#deneyim">Deneyim</a>
+    <a href="#egitim">Eğitim</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+  <div class="hero-text">
+    <h1>Merve Atik</h1>
+    <p class="lead">Motorların içindeki akışı, yanmayı ve ısı geçişini CFD ile inceliyorum. Hedefim: turbofan ve turboprop gibi havacılık motorları geliştiren ekiplerde çalışmak.</p>
+  </div>
+</header>
+
+<main>
+  <section id="hakkimda" class="wrap">
+    <h2>Hakkımda</h2>
+    <p>Hacettepe Üniversitesi Nükleer Enerji Mühendisliği mezunuyum (2020). Mezuniyetimden beri ısı transferi ve akışkanlar üzerine çalışıyorum. Önce mekanik mühendisliği için yazılım geliştirme ve termal analiz yaptım, ardından otomotiv içten yanmalı motorlarında termal ve çok fazlı analizlere geçtim. Şu anda bir havacılık pistonlu motorunun yanma analizi üzerinde çalışıyorum.</p>
+  </section>
+
+  <section id="projeler" class="wrap">
+    <h2>Projeler</h2>
+
+    <article class="project">
+      <h3>Pistonlu motorda hidrojen yanması</h3>
+      <p class="meta">Yüksek lisans tezi, İTÜ Enerji Enstitüsü</p>
+      <p>Hidrojenli pistonlu motorda farklı enjektör tiplerinin yanmaya etkisini CFD ile karşılaştırıyorum. Daha önce SAF (sürdürülebilir havacılık yakıtı) yanması üzerine de çalıştım.</p>
+      <ul class="tags"><li>Yanma</li><li>Hidrojen</li><li>Enjektör karşılaştırması</li></ul>
+    </article>
+
+    <article class="project">
+      <h3>Soğuk akış (motored) analizi</h3>
+      <p class="meta">Ansys Forte</p>
+      <p>Emme supabı kaldırma miktarının giriş kütle debisine etkisini inceledim. Yanma modeline geçmeden önce silindir içi akışı doğrulamak için kullanılan bir çalışma.</p>
+      <ul class="tags"><li>Ansys Forte</li><li>Emme akışı</li><li>Supap kaldırma</li></ul>
+    </article>
+
+    <article class="project">
+      <h3>Kaputaltı termal ve CHT analizleri</h3>
+      <p class="meta">BMC Power</p>
+      <p>Güç ünitesi kaputaltı termal analizleri ve katı-akışkan ısı transferi (CHT) çalışmaları yaptım.</p>
+      <ul class="tags"><li>CHT</li><li>Termal yönetim</li><li>Otomotiv</li></ul>
+    </article>
+
+    <article class="project">
+      <h3>Çok fazlı kaynama analizi</h3>
+      <p class="meta">BMC Power</p>
+      <p>Motor soğutma devresinde kaynama olayını çok fazlı akış modelleriyle inceledim.</p>
+      <ul class="tags"><li>Çok fazlı akış</li><li>Kaynama</li><li>Soğutma</li></ul>
+    </article>
+  </section>
+
+  <section id="deneyim" class="wrap">
+    <h2>Deneyim</h2>
+    <ol class="timeline">
+      <li><strong>Baykar</strong><span>CFD Analiz Mühendisi, 2026 ortası - günümüz</span><p>Havacılık pistonlu motoru yanma analizi.</p></li>
+      <li><strong>BMC Power</strong><span>3,5 yıl</span><p>İçten yanmalı motor termal, CHT ve çok fazlı analizler.</p></li>
+      <li><strong>Simularge</strong><span>2,5 yıl</span><p>Mekanik mühendisliği için yazılım geliştirme ve termal analiz.</p></li>
+    </ol>
+  </section>
+
+  <section id="egitim" class="wrap">
+    <h2>Eğitim</h2>
+    <ul class="plain">
+      <li><strong>İTÜ Enerji Enstitüsü</strong>, Yüksek Lisans (devam ediyor, tez aşamasında)</li>
+      <li><strong>Hacettepe Üniversitesi</strong>, Nükleer Enerji Mühendisliği, Lisans (2020)</li>
+    </ul>
+  </section>
+
+  <section id="iletisim" class="wrap">
+    <h2>İletişim</h2>
+    <p>Projeler, iş birlikleri ve fırsatlar için yazabilirsiniz.</p>
+    <ul class="plain">
+      <li><a href="mailto:EPOSTA@ORNEK.COM">EPOSTA@ORNEK.COM</a></li>
+      <li><a href="https://www.linkedin.com/in/KULLANICI-ADIN">LinkedIn</a></li>
+      <li><a href="https://github.com/KULLANICI-ADIN">GitHub</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="wrap foot">© <span id="yil"></span> Merve Atik</footer>
+
+<script src="flow.js"></script>
+<script>document.getElementById('yil').textContent = new Date().getFullYear();</script>
+</body>
+</html>
